@@ -109,4 +109,4 @@ throw new SyntaxError("Unexpected expression 'import' ... nested dependencies ar
 ```
 
 
-Get involved in this [issue](https://github.com/subversivo58/importModules/issue/1) question to find a solution ... all help is welcome
+Get involved in this [issue](https://github.com/subversivo58/importModules/issues/1) question to find a solution ... all help is welcome
